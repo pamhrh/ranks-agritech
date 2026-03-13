@@ -1,0 +1,79 @@
+[
+  {
+    "id": "training-on-post-harvest-loss-production-and-food-storage-systems",
+    "title": "Training on Post-Harvest Loss Production and Food Storage Systems",
+    "description": "This training focuses on strategies, technologies, and practices to minimize postharvest losses in agricultural value chains. Participants will learn about modern food storage systems, cold chain management, drying and preservation techniques, and quality control measures to ensure food safety and reduce waste from farm to market.",
+    "duration": "5 Days",
+    "level": "Intermediate",
+    "rating": 4.8,
+    "featured": true,
+    "new": false,
+    "courseUrl": "https://idealworkplacesolutions.org/course/training-on-postharvest-loss-management"
+  },
+  {
+    "id": "training-on-agribusiness-entrepreneurship-enterprise-development",
+    "title": "Training on Agribusiness Entrepreneurship & Enterprise Development",
+    "description": "Agribusiness entrepreneurship is a powerful driver of food security, employment creation, value addition, and rural economic transformation. This course equips participants with practical knowledge and strategic skills to identify agribusiness opportunities, develop viable enterprises, and scale sustainable agricultural businesses.",
+    "duration": "5 Days",
+    "level": "Foundation",
+    "rating": 4.8,
+    "featured": false,
+    "new": false,
+    "courseUrl": "https://idealworkplacesolutions.org/course/training-on-agribusiness-entrepreneurship-enterprise-development"
+  },
+  {
+    "id": "training-on-irrigation-water-management-in-agriculture",
+    "title": "Training on Irrigation & Water Management in Agriculture",
+    "description": "This course provides a strategic and practical approach to irrigation and agricultural water management, focusing on efficient water use, modern irrigation technologies, and sustainable practices that enhance crop productivity while conserving water resources.",
+    "duration": "5 Days",
+    "level": "Intermediate",
+    "rating": 4.8,
+    "featured": false,
+    "new": true,
+    "courseUrl": "https://idealworkplacesolutions.org/course/training-on-irrigation-water-management-in-agriculture"
+  },
+  {
+    "id": "training-on-integrated-pest-management-biological-controls",
+    "title": "Training on Integrated Pest Management & Biological Controls",
+    "description": "This course provides a practical understanding of integrated pest management and biological control approaches used in sustainable agriculture. Participants will learn how to identify pests, implement biological controls, and apply IPM strategies that reduce chemical inputs while maintaining crop health and yields.",
+    "duration": "5 Days",
+    "level": "Foundation",
+    "rating": 4.8,
+    "featured": false,
+    "new": false,
+    "courseUrl": "https://idealworkplacesolutions.org/course/training-on-integrated-pest-management-biological-controls"
+  },
+  {
+    "id": "training-on-agritech-adoption-digital-tools-for-smallholders",
+    "title": "Training on AgriTech Adoption & Digital Tools for Smallholders",
+    "description": "Digital technologies are transforming smallholder agriculture by improving productivity, market access, and resilience. This course equips participants with the knowledge and hands-on skills to adopt and leverage modern agritech solutions — including mobile apps, IoT sensors, and digital platforms — to optimize farming operations.",
+    "duration": "5 Days",
+    "level": "Intermediate",
+    "rating": 4.8,
+    "featured": true,
+    "new": true,
+    "courseUrl": "https://idealworkplacesolutions.org/course/training-on-agritech-adoption-digital-tools-for-smallholders"
+  },
+  {
+    "id": "training-on-ai-data-analytics-in-agriculture",
+    "title": "Training on AI & Data Analytics in Agriculture",
+    "description": "Artificial Intelligence (AI) and data analytics are transforming agriculture by enabling precision farming, predictive decision-making, and resource optimization. This course provides participants with practical skills to apply AI-powered tools and data-driven insights across crop management, yield prediction, pest detection, and farm operations.",
+    "duration": "5 Days",
+    "level": "Advanced",
+    "rating": 4.8,
+    "featured": true,
+    "new": true,
+    "courseUrl": "https://idealworkplacesolutions.org/course/training-on-ai-data-analytics-in-agriculture"
+  },
+  {
+    "id": "training-on-crop-rotation-and-diversification-for-soil-fertility-and-pest-control",
+    "title": "Training on Crop Rotation and Diversification for Soil Fertility and Pest Control",
+    "description": "Effective crop rotation and diversification are key strategies for maintaining soil fertility, improving productivity, and managing pests naturally. This course equips participants with practical knowledge on designing rotation plans, selecting complementary crops, and building resilient farming systems.",
+    "duration": "5 Days",
+    "level": "Foundation",
+    "rating": 4.8,
+    "featured": false,
+    "new": false,
+    "courseUrl": "https://idealworkplacesolutions.org/course/training-on-crop-rotation-and-diversification-for-soil-fertility-and-pest-control"
+  }
+]
